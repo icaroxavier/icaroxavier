@@ -3,11 +3,6 @@
 <b>Link to my Online portfolio:</b> <a href="https://xalodev.vercel.app" target="_blank">Ícaro Xavier</a>
  <br>
  
- <div>
-  <a href="https://github.com/icaroxavier">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=icaroxavier&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icaroxavier&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
 <br>
 
 <br>
