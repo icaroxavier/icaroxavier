@@ -14,7 +14,7 @@ I build fintech, crypto and capital-markets products across the stack: backend s
 
 ## What I'm doing now
 
-At **Zerohash**, a crypto and payments infrastructure company, I:
+Day to day, I:
 
 - Build Go services (gRPC, NATS) and ship features end to end through Node.js and React
 - Build React SDKs that enterprise clients embed in their own products
@@ -25,7 +25,6 @@ At **Zerohash**, a crypto and payments infrastructure company, I:
 
 | Company | Role | Period | Focus |
 | --- | --- | --- | --- |
-| **Zerohash** | Senior Software Engineer | Nov 2025 – Present | Crypto and payments infrastructure |
 | **BMO** | Senior Software Engineer | Nov 2024 – Oct 2025 | Institutional trading platform with real-time data |
 | **NowCM** | Software Engineer, Full-Stack | Apr 2023 – Oct 2024 | Bond issuance platform and company-wide design system |
 | **Omie** | Software Engineer, Full-Stack | Apr 2022 – Mar 2023 | Accounting automation SaaS |
