@@ -25,7 +25,7 @@ Day to day, I:
 
 | Company | Role | Period | Focus |
 | --- | --- | --- | --- |
-| **BMO** | Senior Software Engineer | Nov 2024 – Oct 2025 | Institutional trading platform with real-time data |
+| **BMO** | Senior Software Engineer | Nov 2024 – Present | Institutional trading platform with real-time data |
 | **NowCM** | Software Engineer, Full-Stack | Apr 2023 – Oct 2024 | Bond issuance platform and company-wide design system |
 | **Omie** | Software Engineer, Full-Stack | Apr 2022 – Mar 2023 | Accounting automation SaaS |
 | **Certare** | Software Engineer | Oct 2021 – Mar 2022 | Web and mobile apps with maps and geodata |
